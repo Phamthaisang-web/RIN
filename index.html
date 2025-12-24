@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHÚC RIN</title>
+<link rel="stylesheet" href="tim.css">
+
+</head>
+
+<body>
+
+<button id="openBtn">🎄 MỞ 🎄</button>
+
+<svg viewBox="0 0 512 512">
+<defs>
+    <clipPath id="heartClip">
+        <path d="M256 464 C256 464 48 320 48 192 C48 112 112 64 176 64
+        C224 64 256 96 256 96 C256 96 288 64 336 64
+        C400 64 464 112 464 192 C464 320 256 464 256 464 Z"/>
+    </clipPath>
+
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#ff1e1e"/>
+        <stop offset="50%" stop-color="#ffcc00"/>
+        <stop offset="100%" stop-color="#00ffd5"/>
+    </linearGradient>
+</defs>
+
+<image href="image.png" x="48" y="64" width="416" height="400"
+clip-path="url(#heartClip)" preserveAspectRatio="xMidYMid slice"/>
+
+
+<g class="tree" transform="translate(0,260) scale(1.1)">
+    <polygon fill="#0aff9d" points="0,90 50,0 100,90"/>
+    <polygon fill="#00d084" points="10,140 50,50 90,140"/>
+    <polygon fill="#00a86b" points="20,190 50,100 80,190"/>
+    <rect x="44" y="190" width="12" height="26" fill="#7a4a2e"/>
+    <polygon class="tree-star"
+        points="50,-18 56,-6 70,-6 58,4 64,18 50,10 36,18 42,4 30,-6 44,-6"/>
+</g>
+
+
+<g class="tree" transform="translate(412,260) scale(1.1)">
+    <polygon fill="#0aff9d" points="0,90 50,0 100,90"/>
+    <polygon fill="#00d084" points="10,140 50,50 90,140"/>
+    <polygon fill="#00a86b" points="20,190 50,100 80,190"/>
+    <rect x="44" y="190" width="12" height="26" fill="#7a4a2e"/>
+    <polygon class="tree-star"
+        points="50,-18 56,-6 70,-6 58,4 64,18 50,10 36,18 42,4 30,-6 44,-6"/>
+</g>
+
+
+<path class="heart red glow" d="M256 464 C256 464 48 320 48 192 C48 112 112 64 176 64 C224 64 256 96 256 96 C256 96 288 64 336 64 C400 64 464 112 464 192 C464 320 256 464 256 464 Z"/>
+<path class="heart red main" d="M256 464 C256 464 48 320 48 192 C48 112 112 64 176 64 C224 64 256 96 256 96 C256 96 288 64 336 64 C400 64 464 112 464 192 C464 320 256 464 256 464 Z"/>
+
+<path class="heart blue glow" d="M256 464 C256 464 48 320 48 192 C48 112 112 64 176 64 C224 64 256 96 256 96 C256 96 288 64 336 64 C400 64 464 112 464 192 C464 320 256 464 256 464 Z"/>
+<path class="heart blue main" d="M256 464 C256 464 48 320 48 192 C48 112 112 64 176 64 C224 64 256 96 256 96 C256 96 288 64 336 64 C400 64 464 112 464 192 C464 320 256 464 256 464 Z"/>
+
+<text x="256" y="350" class="noidung">CHÚC EM NOEL VUI VẺ</text>
+</svg>
+
+<div class="letter">
+    <h3>Gửi em 🎄</h3>
+    <p>
+        Noel này anh chỉ mong  
+        em luôn vui vẻ, bình an  
+        và mỉm cười thật nhiều.
+    </p>
+    <p>
+        Dù trời có lạnh  
+        thì mong trái tim em  
+        vẫn luôn ấm áp ❤️
+    </p>
+    <div class="heart-mini">❤️ 🎄 ❤️</div>
+</div>
+<script>
+document.getElementById("openBtn").onclick = () => {
+    document.body.classList.add("show");
+    document.getElementById("openBtn").style.display = "none";
+};
+</script>
+
+</body>
+</html>
